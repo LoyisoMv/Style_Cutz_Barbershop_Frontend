@@ -256,7 +256,7 @@
 
     <!-- About Us Section -->
     <div class="section" style="padding: 100px 20px;">
-        <img src="/Images/haircut1.jpg" alt="About Us">
+        <img src="/Images/S-Curl.jpg" alt="About Us">
         <h2>About Us</h2>
         <div>
             <p style="max-width: 600px; margin: auto;">
@@ -290,7 +290,7 @@
     -->
     <!-- Contact Section -->
     <div class="section" style="padding: 100px 20px;">
-        <img src="/Images/haircut3.jpg" alt="Contact Us">
+        <img src="/Images/Quiff.jpg" alt="Contact Us">
         <h2>Get In Touch</h2>
         <p>Have questions? We're here to help!</p>
         <asp:Button ID="btnContact" runat="server" Text="Contact Us" CssClass="btn" OnClick="Contact_Click" />
